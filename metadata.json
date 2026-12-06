@@ -1,0 +1,8 @@
+{
+  "name": "Karsa Studio",
+  "description": "Platform manajemen client, aset brand, analitik performa, dan pembuat desain konten Instagram terintegrasi Google Sheets & Google Flow AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
